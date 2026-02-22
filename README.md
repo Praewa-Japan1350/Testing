@@ -1,5 +1,5 @@
-<<<<<<< HEAD
-# project
-=======
-# Testing
->>>>>>> be293feb7f2ea6af9eaf5f6b7fc80fceeb0f2210
+#รัน test
+python -m pytest
+
+#รัน coverage
+python -m pytest --cov=. --cov-report=term-missing
